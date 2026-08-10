@@ -93,11 +93,15 @@ export default function Home() {
     }
   }, []);
 
+  const loteProps =
+    serie && serie.lote_id !== null
+      ? (lotes.find((f) => (f.properties as unknown as LoteProps)?.id === serie.lote_id)
+          ?.properties as unknown as LoteProps | undefined)
+      : undefined;
   const tituloLote = serie
     ? serie.lote_id === null
       ? "Tu lote"
-      : ((lotes.find((f) => (f.properties as unknown as LoteProps)?.id === serie.lote_id)
-          ?.properties as unknown as LoteProps | undefined)?.nombre ?? serie.lote_id)
+      : (loteProps?.nombre ?? serie.lote_id)
     : null;
 
   const seleccionada = serie?.campanas.filter((c) => c.campana === campana) ?? [];
@@ -109,7 +113,10 @@ export default function Home() {
   return (
     <>
     <main className="mx-auto w-full max-w-3xl flex-1 p-4 space-y-4">
-      <h1 className="text-xl font-bold">Monitor NDVI de Lotes</h1>
+      <header>
+        <h1 className="text-xl font-bold">¿Cómo vino tu lote?</h1>
+        <p className="text-xs text-neutral-500">Monitor NDVI · Sentinel-2, campaña por campaña</p>
+      </header>
       <LoteMap lotes={lotes} seleccionado={loteId} onSelect={elegirLote} onMapReady={setMapa} />
       <div className="flex flex-wrap items-center gap-2">
         {!dibujando && (
@@ -177,7 +184,18 @@ export default function Home() {
           )}
         </div>
       )}
-      {tituloLote && <h2 className="text-lg font-semibold">{tituloLote}</h2>}
+      {tituloLote && (
+        <div>
+          <h2 className="text-lg font-semibold">{tituloLote}</h2>
+          {loteProps && (
+            <p className="text-sm text-neutral-600">
+              {loteProps.localidad}, {loteProps.provincia} · {loteProps.superficie_ha} ha ·{" "}
+              {loteProps.cultivo_tipico}
+            </p>
+          )}
+          {loteProps?.notas_demo && <p className="text-xs text-neutral-500">{loteProps.notas_demo}</p>}
+        </div>
+      )}
       {serie && !compararCon && (
         <button
           className={`rounded border px-3 py-2 text-sm ${FOCUS}`}
@@ -202,7 +220,15 @@ export default function Home() {
           </button>
         </div>
       )}
-      {paraGrafico.length > 0 && <SerieChart campanas={paraGrafico} />}
+      {paraGrafico.length > 0 && (
+        <>
+          <SerieChart campanas={paraGrafico} />
+          <p className="text-xs text-neutral-500">
+            La línea muestra qué tan verde estuvo el lote visto desde el satélite. Más alto, más
+            follaje vivo. Los días nublados se sacan.
+          </p>
+        </>
+      )}
       {seleccionada[0]?.fenologia.doble_cultivo && (
         <p className="text-sm text-green-800">
           Este lote tuvo doble cultivo: la curva marca dos picos en la misma campaña.
