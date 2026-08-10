@@ -13,6 +13,13 @@ function diaDeCampana(fecha: string, campana: string): number {
 
 const COLORES = ["#15803d", "#b45309"]; // green: selected, amber: comparison
 
+// Qualitative NDVI bands (DOMINIO.md): illustrative thresholds, not a classification
+const FRANJAS = [
+  { desde: 0, hasta: 0.2, fill: "rgba(168,162,158,0.10)", texto: "suelo desnudo" },
+  { desde: 0.2, hasta: 0.5, fill: "rgba(132,204,22,0.08)", texto: "cultivo creciendo" },
+  { desde: 0.5, hasta: 1, fill: "rgba(21,128,61,0.08)", texto: "pleno vigor" },
+] as const;
+
 export default function SerieChart({ campanas }: { campanas: Campana[] }) {
   const ref = useRef<HTMLDivElement>(null);
 
@@ -73,6 +80,23 @@ export default function SerieChart({ campanas }: { campanas: Campana[] }) {
             : series2),
         ],
         hooks: {
+          drawClear: [
+            (u) => {
+              const ctx = u.ctx;
+              ctx.save();
+              for (const fr of FRANJAS) {
+                const yTop = u.valToPos(fr.hasta, "y", true);
+                const yBot = u.valToPos(fr.desde, "y", true);
+                ctx.fillStyle = fr.fill;
+                ctx.fillRect(u.bbox.left, yTop, u.bbox.width, yBot - yTop);
+                ctx.fillStyle = "#78716c";
+                ctx.font = "12px system-ui";
+                ctx.textAlign = "right";
+                ctx.fillText(fr.texto, u.bbox.left + u.bbox.width - 6, yBot - 6);
+              }
+              ctx.restore();
+            },
+          ],
           draw: [
             (u) => {
               // annotate detected peaks: honest label, "probable", never species certainty
