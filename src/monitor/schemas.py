@@ -52,6 +52,9 @@ class CampanaSerie(BaseModel):
     campana: str
     puntos: list[Punto]
     fenologia: Fenologia
+    # Plain-language summaries (relato.py). Optional: esquema-1 files lack them.
+    relato: str | None = None
+    comparativa: str | None = None
     borde_no_recortado: bool = False
 
 
@@ -64,7 +67,7 @@ class PipelineInfo(BaseModel):
 
 
 class SerieResponse(BaseModel):
-    esquema: int = 1
+    esquema: int = 2
     lote_id: str | None = None
     generado_en: datetime
     pipeline: PipelineInfo

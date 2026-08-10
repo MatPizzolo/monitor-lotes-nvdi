@@ -9,6 +9,8 @@ from pathlib import Path
 from monitor.fenologia import analyze_campaign
 from monitor.lotes import load_lotes
 from monitor.pipeline_info import PIPELINE_INFO
+from monitor.relato import comparativa as comparativa_texto
+from monitor.relato import relato_campana
 from monitor.schemas import Punto
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
@@ -33,20 +35,25 @@ def run(
     for feature in lotes:
         lote_id = feature["properties"]["id"]
         campanas = []
+        previa = None  # tuple[str, Fenologia] | None: previous campaign feeds the comparison
         for campana in campanas_desde(desde, hasta_year):
             puntos_raw, borde = serie_fn(feature["geometry"], campana)
             puntos = [Punto(**p) for p in puntos_raw]
             feno = analyze_campaign([p.fecha for p in puntos], [p.ndvi for p in puntos], campana)
+            comp = comparativa_texto(feno, campana, previa[1], previa[0]) if previa else None
             campanas.append(
                 {
                     "campana": campana,
                     "puntos": [p.model_dump(mode="json") for p in puntos],
                     "fenologia": feno.model_dump(mode="json"),
+                    "relato": relato_campana(feno),
+                    "comparativa": comp,
                     "borde_no_recortado": borde,
                 }
             )
+            previa = (campana, feno)
         doc = {
-            "esquema": 1,
+            "esquema": 2,
             "lote_id": lote_id,
             "generado_en": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
             "pipeline": PIPELINE_INFO,

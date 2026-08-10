@@ -111,3 +111,14 @@ def test_tiles_rejects_invalid_fecha():
     r = TestClient(app).get("/tiles/ndvi", params={"campana": "2022/23", "fecha": "not-a-date"})
     assert r.status_code == 422
     assert "Fecha inválida" in r.json()["detail"]
+
+
+def test_serie_viva_incluye_relato(client):
+    r = client.post("/serie", json={"geometria": POLY, "campanas": ["2022/23"]})
+    body = r.json()
+    assert body["esquema"] == 2
+    # fake_serie da un solo punto: sin picos, pero el relato existe igual
+    assert (
+        body["campanas"][0]["relato"] == "No se detectó un ciclo de cultivo claro en esta campaña."
+    )
+    assert body["campanas"][0]["comparativa"] is None  # primera campaña pedida
