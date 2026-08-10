@@ -11,6 +11,12 @@ export function campanasDisponibles(serie: Serie): string[] {
   return serie.campanas.map((c) => c.campana);
 }
 
+// Day offset inside a campaign (July 1st = 0). Shared by chart and sparklines.
+export function diaDeCampana(fecha: string, campana: string): number {
+  const start = Date.UTC(parseInt(campana.slice(0, 4)), 6, 1); // July 1st
+  return (Date.parse(fecha) - start) / 86_400_000;
+}
+
 // Campaña = 1 jul → 30 jun (global constraint). Se usa como default para el dibujo
 // en vivo cuando todavía no hay ningún lote de referencia elegido.
 export function campanaActual(ahora: Date = new Date()): string {

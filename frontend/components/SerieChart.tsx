@@ -3,13 +3,8 @@
 import { useEffect, useRef } from "react";
 import uPlot from "uplot";
 import "uplot/dist/uPlot.min.css";
-import { ETIQUETAS } from "@/lib/campanas";
+import { diaDeCampana, ETIQUETAS } from "@/lib/campanas";
 import type { Campana } from "@/lib/types";
-
-function diaDeCampana(fecha: string, campana: string): number {
-  const start = Date.UTC(parseInt(campana.slice(0, 4)), 6, 1); // July 1st
-  return (Date.parse(fecha) - start) / 86_400_000;
-}
 
 const COLORES = ["#15803d", "#b45309"]; // green: selected, amber: comparison
 

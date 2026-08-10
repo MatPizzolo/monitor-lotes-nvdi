@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { fetchLotes, fetchSerie, postSerie } from "@/lib/api";
 import { campanaActual } from "@/lib/campanas";
+import CampanaSelector from "@/components/CampanaSelector";
 import type { LoteProps, Serie } from "@/lib/types";
 
 const SerieChart = dynamic(() => import("@/components/SerieChart"), { ssr: false });
@@ -169,20 +170,17 @@ export default function Home() {
               return <option key={p.id} value={p.id}>{p.nombre} — {p.localidad}</option>;
             })}
           </select>
-          {serie && (
-            <select
-              aria-label="Elegí una campaña"
-              className={`rounded border p-2 ${FOCUS}`}
-              value={campana}
-              onChange={(e) => {
-                setCompararCon(null);
-                setCampana(e.target.value);
-              }}
-            >
-              {serie.campanas.map((c) => <option key={c.campana}>{c.campana}</option>)}
-            </select>
-          )}
         </div>
+      )}
+      {serie && serie.campanas.length > 1 && (
+        <CampanaSelector
+          campanas={serie.campanas}
+          seleccionada={campana}
+          onSelect={(c) => {
+            setCompararCon(null);
+            setCampana(c);
+          }}
+        />
       )}
       {tituloLote && (
         <div>
