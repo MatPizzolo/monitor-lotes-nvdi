@@ -220,7 +220,14 @@ export default function Home() {
       )}
       {paraGrafico.length > 0 && (
         <>
-          <SerieChart campanas={paraGrafico} />
+          <SerieChart
+            campanas={paraGrafico}
+            historico={
+              !compararCon && serie && serie.lote_id !== null && serie.campanas.length >= 3
+                ? serie.campanas.filter((c) => c.campana !== campana)
+                : []
+            }
+          />
           <p className="text-xs text-neutral-500">
             La línea muestra qué tan verde estuvo el lote visto desde el satélite. Más alto, más
             follaje vivo. Los días nublados se sacan.
