@@ -37,7 +37,7 @@ que la demo funcione sin Earth Engine, sin credenciales y sin backend.
 
 ```json
 {
-  "esquema": 1,
+  "esquema": 2,
   "lote_id": "rio-cuarto-01",
   "generado_en": "2026-08-05T14:32:00Z",
   "pipeline": {
@@ -51,7 +51,9 @@ que la demo funcione sin Earth Engine, sin credenciales y sin backend.
     {
       "campana": "2022/23",
       "puntos": [{ "fecha": "2022-07-04", "ndvi": 0.213, "sd": 0.041, "pixeles": 1284 }],
-      "fenologia": { "picos": [], "doble_cultivo": false }
+      "fenologia": { "picos": [], "doble_cultivo": false },
+      "relato": "No se detectó un ciclo de cultivo claro en esta campaña.",
+      "comparativa": null
     }
   ]
 }
@@ -69,6 +71,11 @@ arranca mostrando qué parámetro se movió y el resto se explica solo.
 
 El campo `esquema` cumple la misma función a nivel de forma: si algún día cambia la estructura,
 la API puede rechazar archivos viejos en vez de servir datos mal interpretados.
+
+`relato` y `comparativa` (esquema 2) son resúmenes en lenguaje llano generados por plantilla
+desde los picos (`src/monitor/relato.py`); `comparativa` compara el pico principal contra la
+campaña anterior y es `null` en la primera campaña o cuando alguna de las dos no tiene picos.
+Los archivos con esquema 1 no traen estos campos y el frontend simplemente no muestra el texto.
 
 ---
 

@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { fetchLotes, fetchSerie, postSerie } from "@/lib/api";
 import { campanaActual } from "@/lib/campanas";
+import CampanaSelector from "@/components/CampanaSelector";
 import type { LoteProps, Serie } from "@/lib/types";
 
 const SerieChart = dynamic(() => import("@/components/SerieChart"), { ssr: false });
@@ -93,11 +94,15 @@ export default function Home() {
     }
   }, []);
 
+  const loteProps =
+    serie && serie.lote_id !== null
+      ? (lotes.find((f) => (f.properties as unknown as LoteProps)?.id === serie.lote_id)
+          ?.properties as unknown as LoteProps | undefined)
+      : undefined;
   const tituloLote = serie
     ? serie.lote_id === null
       ? "Tu lote"
-      : ((lotes.find((f) => (f.properties as unknown as LoteProps)?.id === serie.lote_id)
-          ?.properties as unknown as LoteProps | undefined)?.nombre ?? serie.lote_id)
+      : (loteProps?.nombre ?? serie.lote_id)
     : null;
 
   const seleccionada = serie?.campanas.filter((c) => c.campana === campana) ?? [];
@@ -109,7 +114,10 @@ export default function Home() {
   return (
     <>
     <main className="mx-auto w-full max-w-3xl flex-1 p-4 space-y-4">
-      <h1 className="text-xl font-bold">Monitor NDVI de Lotes</h1>
+      <header>
+        <h1 className="text-xl font-bold">¿Cómo vino tu lote?</h1>
+        <p className="text-xs text-neutral-500">Monitor NDVI · Sentinel-2, campaña por campaña</p>
+      </header>
       <LoteMap lotes={lotes} seleccionado={loteId} onSelect={elegirLote} onMapReady={setMapa} />
       <div className="flex flex-wrap items-center gap-2">
         {!dibujando && (
@@ -162,22 +170,30 @@ export default function Home() {
               return <option key={p.id} value={p.id}>{p.nombre} — {p.localidad}</option>;
             })}
           </select>
-          {serie && (
-            <select
-              aria-label="Elegí una campaña"
-              className={`rounded border p-2 ${FOCUS}`}
-              value={campana}
-              onChange={(e) => {
-                setCompararCon(null);
-                setCampana(e.target.value);
-              }}
-            >
-              {serie.campanas.map((c) => <option key={c.campana}>{c.campana}</option>)}
-            </select>
-          )}
         </div>
       )}
-      {tituloLote && <h2 className="text-lg font-semibold">{tituloLote}</h2>}
+      {serie && serie.campanas.length > 1 && (
+        <CampanaSelector
+          campanas={serie.campanas}
+          seleccionada={campana}
+          onSelect={(c) => {
+            setCompararCon(null);
+            setCampana(c);
+          }}
+        />
+      )}
+      {tituloLote && (
+        <div>
+          <h2 className="text-lg font-semibold">{tituloLote}</h2>
+          {loteProps && (
+            <p className="text-sm text-neutral-600">
+              {loteProps.localidad}, {loteProps.provincia} · {loteProps.superficie_ha} ha ·{" "}
+              {loteProps.cultivo_tipico}
+            </p>
+          )}
+          {loteProps?.notas_demo && <p className="text-xs text-neutral-500">{loteProps.notas_demo}</p>}
+        </div>
+      )}
       {serie && !compararCon && (
         <button
           className={`rounded border px-3 py-2 text-sm ${FOCUS}`}
@@ -202,11 +218,37 @@ export default function Home() {
           </button>
         </div>
       )}
-      {paraGrafico.length > 0 && <SerieChart campanas={paraGrafico} />}
-      {seleccionada[0]?.fenologia.doble_cultivo && (
-        <p className="text-sm text-green-800">
-          Este lote tuvo doble cultivo: la curva marca dos picos en la misma campaña.
-        </p>
+      {paraGrafico.length > 0 && (
+        <>
+          <SerieChart
+            campanas={paraGrafico}
+            historico={
+              !compararCon && serie && serie.lote_id !== null && serie.campanas.length >= 3
+                ? serie.campanas.filter((c) => c.campana !== campana)
+                : []
+            }
+          />
+          <p className="text-xs text-neutral-500">
+            La línea muestra qué tan verde estuvo el lote visto desde el satélite. Más alto, más
+            follaje vivo. Los días nublados se sacan.
+          </p>
+        </>
+      )}
+      {seleccionada[0] && (
+        <div className="space-y-1">
+          {seleccionada[0].relato ? (
+            <p className="text-sm font-medium text-green-900">{seleccionada[0].relato}</p>
+          ) : (
+            seleccionada[0].fenologia.doble_cultivo && (
+              <p className="text-sm text-green-800">
+                Este lote tuvo doble cultivo: la curva marca dos picos en la misma campaña.
+              </p>
+            )
+          )}
+          {seleccionada[0].comparativa && (
+            <p className="text-sm text-neutral-600">{seleccionada[0].comparativa}</p>
+          )}
+        </div>
       )}
     </main>
     <footer className="mx-auto w-full max-w-3xl px-4 py-3 text-xs text-neutral-500 space-y-1">

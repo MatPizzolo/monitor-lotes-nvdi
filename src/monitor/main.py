@@ -12,6 +12,8 @@ from monitor import lotes
 from monitor.fenologia import analyze_campaign
 from monitor.geo import GeometriaInvalida, validar_poligono
 from monitor.pipeline_info import PIPELINE_INFO
+from monitor.relato import comparativa as comparativa_texto
+from monitor.relato import relato_campana
 from monitor.schemas import (
     CampanaSerie,
     Fenologia,
@@ -96,13 +98,25 @@ def post_serie(
         return SerieResponse(**_cache[key])
 
     campanas = []
-    for c in req.campanas:
+    previa: tuple[str, Fenologia] | None = None
+    # Chronological order regardless of request order: "YYYY/YY" sorts lexicographically
+    # the same as chronologically, and this matches the cache key above, which also sorts.
+    for c in sorted(req.campanas):
         puntos_raw, borde = serie_fn(req.geometria, c)
         puntos = [Punto(**p) for p in puntos_raw]
         feno = analyze_campaign([p.fecha for p in puntos], [p.ndvi for p in puntos], c)
+        comp = comparativa_texto(feno, c, previa[1], previa[0]) if previa else None
         campanas.append(
-            CampanaSerie(campana=c, puntos=puntos, fenologia=feno, borde_no_recortado=borde)
+            CampanaSerie(
+                campana=c,
+                puntos=puntos,
+                fenologia=feno,
+                relato=relato_campana(feno),
+                comparativa=comp,
+                borde_no_recortado=borde,
+            )
         )
+        previa = (c, feno)
 
     resp = SerieResponse(generado_en=datetime.now(UTC), pipeline=PIPELINE_INFO, campanas=campanas)
     _cache[key] = resp.model_dump(mode="json")
