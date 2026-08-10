@@ -1,0 +1,16 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "test-lote-01", "nombre": "Lote de prueba", "localidad": "Río Cuarto",
+        "provincia": "Córdoba", "region": "sur-cordoba", "superficie_ha": 100.0,
+        "cultivo_tipico": "maíz", "notas_demo": "solo para tests"
+      },
+      "geometry": {"type": "Polygon", "coordinates": [[
+        [-64.35, -33.10], [-64.35, -33.109], [-64.339, -33.109], [-64.339, -33.10], [-64.35, -33.10]
+      ]]}
+    }
+  ]
+}

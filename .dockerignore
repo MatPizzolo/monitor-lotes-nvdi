@@ -1,0 +1,11 @@
+frontend
+tests
+docs
+.git
+.venv/
+.env
+node_modules
+secrets/
+.superpowers/
+.pytest_cache/
+.ruff_cache/

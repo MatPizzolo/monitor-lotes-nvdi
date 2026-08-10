@@ -1,0 +1,20 @@
+{
+  "esquema": 1,
+  "lote_id": "test-lote-01",
+  "generado_en": "2026-08-04T12:00:00Z",
+  "pipeline": {
+    "coleccion": "COPERNICUS/S2_SR_HARMONIZED",
+    "mascara": "GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED",
+    "cs_umbral": 0.6, "buffer_m": -20, "fraccion_minima_pixeles": 0.6
+  },
+  "campanas": [
+    {"campana": "2022/23",
+     "puntos": [{"fecha": "2022-07-04", "ndvi": 0.213, "sd": 0.041, "pixeles": 1284},
+                {"fecha": "2022-10-12", "ndvi": 0.611, "sd": 0.05, "pixeles": 1290},
+                {"fecha": "2023-03-10", "ndvi": 0.58, "sd": 0.047, "pixeles": 1275}],
+     "fenologia": {"picos": [], "doble_cultivo": false}},
+    {"campana": "2023/24",
+     "puntos": [{"fecha": "2023-07-08", "ndvi": 0.25, "sd": 0.03, "pixeles": 1280}],
+     "fenologia": {"picos": [], "doble_cultivo": false}}
+  ]
+}

@@ -1,0 +1,31 @@
+# --- Credenciales ---------------------------------------------------------
+# La key del service account de Earth Engine NUNCA entra al repo.
+.env
+secrets/
+*-key.json
+gee-key.json
+service-account*.json
+monitor-lotes-nvdi-*.json
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node.js y Frontend -------------------------------------------------------
+node_modules/
+.next/
+frontend/public/data/
+
+# --- Sistema --------------------------------------------------------------
+.DS_Store
+
+# --- Nota sobre data/ -----------------------------------------------------
+# data/series/ y data/lotes.geojson SÍ se versionan, a propósito: son lo que
+# hace que la demo funcione sin red ni credenciales. Ver docs/SPEC.md §5.
+# No agregar reglas que los ignoren.
