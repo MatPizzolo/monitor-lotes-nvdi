@@ -99,7 +99,9 @@ def post_serie(
 
     campanas = []
     previa: tuple[str, Fenologia] | None = None
-    for c in req.campanas:
+    # Chronological order regardless of request order: "YYYY/YY" sorts lexicographically
+    # the same as chronologically, and this matches the cache key above, which also sorts.
+    for c in sorted(req.campanas):
         puntos_raw, borde = serie_fn(req.geometria, c)
         puntos = [Punto(**p) for p in puntos_raw]
         feno = analyze_campaign([p.fecha for p in puntos], [p.ndvi for p in puntos], c)

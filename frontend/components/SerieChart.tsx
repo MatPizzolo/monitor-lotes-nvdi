@@ -128,9 +128,13 @@ export default function SerieChart({
                 ctx.fillStyle = fr.fill;
                 ctx.fillRect(u.bbox.left, yTop, u.bbox.width, yBot - yTop);
                 ctx.fillStyle = "#78716c";
-                ctx.font = "12px system-ui";
+                ctx.font = `${Math.round(12 * uPlot.pxRatio)}px system-ui`;
                 ctx.textAlign = "right";
-                ctx.fillText(fr.texto, u.bbox.left + u.bbox.width - 6, yBot - 6);
+                ctx.fillText(
+                  fr.texto,
+                  u.bbox.left + u.bbox.width - 6 * uPlot.pxRatio,
+                  yBot - 6 * uPlot.pxRatio,
+                );
               }
               ctx.restore();
             },
@@ -176,10 +180,10 @@ export default function SerieChart({
                 ctx.save();
                 ctx.fillStyle = "#166534";
                 ctx.beginPath();
-                ctx.arc(cx, cy, 5, 0, Math.PI * 2);
+                ctx.arc(cx, cy, 5 * uPlot.pxRatio, 0, Math.PI * 2);
                 ctx.fill();
-                ctx.font = "12px system-ui";
-                ctx.fillText(ETIQUETAS[pico.etiqueta], cx + 8, cy - 8);
+                ctx.font = `${Math.round(12 * uPlot.pxRatio)}px system-ui`;
+                ctx.fillText(ETIQUETAS[pico.etiqueta], cx + 8 * uPlot.pxRatio, cy - 8 * uPlot.pxRatio);
                 ctx.restore();
               }
             },

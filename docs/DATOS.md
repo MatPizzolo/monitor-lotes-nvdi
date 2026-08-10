@@ -52,7 +52,7 @@ que la demo funcione sin Earth Engine, sin credenciales y sin backend.
       "campana": "2022/23",
       "puntos": [{ "fecha": "2022-07-04", "ndvi": 0.213, "sd": 0.041, "pixeles": 1284 }],
       "fenologia": { "picos": [], "doble_cultivo": false },
-      "relato": "Hubo dos cultivos: uno de invierno (probable trigo o cebada) con su mejor momento a fines de octubre, y uno de verano (probable soja de segunda o maíz tardío) que picó a principios de marzo.",
+      "relato": "No se detectó un ciclo de cultivo claro en esta campaña.",
       "comparativa": null
     }
   ]
