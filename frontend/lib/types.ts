@@ -8,6 +8,7 @@ export interface Pico {
 export interface Fenologia { picos: Pico[]; doble_cultivo: boolean }
 export interface Campana {
   campana: string; puntos: Punto[]; fenologia: Fenologia;
+  relato?: string; comparativa?: string | null;
   borde_no_recortado?: boolean;
 }
 export interface Serie {

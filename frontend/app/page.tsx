@@ -229,10 +229,21 @@ export default function Home() {
           </p>
         </>
       )}
-      {seleccionada[0]?.fenologia.doble_cultivo && (
-        <p className="text-sm text-green-800">
-          Este lote tuvo doble cultivo: la curva marca dos picos en la misma campaña.
-        </p>
+      {seleccionada[0] && (
+        <div className="space-y-1">
+          {seleccionada[0].relato ? (
+            <p className="text-sm font-medium text-green-900">{seleccionada[0].relato}</p>
+          ) : (
+            seleccionada[0].fenologia.doble_cultivo && (
+              <p className="text-sm text-green-800">
+                Este lote tuvo doble cultivo: la curva marca dos picos en la misma campaña.
+              </p>
+            )
+          )}
+          {seleccionada[0].comparativa && (
+            <p className="text-sm text-neutral-600">{seleccionada[0].comparativa}</p>
+          )}
+        </div>
       )}
     </main>
     <footer className="mx-auto w-full max-w-3xl px-4 py-3 text-xs text-neutral-500 space-y-1">
