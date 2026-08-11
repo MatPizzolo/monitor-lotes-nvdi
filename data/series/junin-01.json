@@ -1,0 +1,2286 @@
+{
+ "esquema": 2,
+ "lote_id": "junin-01",
+ "generado_en": "2026-08-11T23:08:21.189724Z",
+ "pipeline": {
+  "coleccion": "COPERNICUS/S2_SR_HARMONIZED",
+  "mascara": "GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED",
+  "cs_umbral": 0.6,
+  "buffer_m": -20,
+  "fraccion_minima_pixeles": 0.6
+ },
+ "campanas": [
+  {
+   "campana": "2017/18",
+   "puntos": [
+    {
+     "fecha": "2017-08-30",
+     "ndvi": 0.266,
+     "sd": 0.097,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2017-09-19",
+     "ndvi": 0.274,
+     "sd": 0.099,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2017-10-14",
+     "ndvi": 0.347,
+     "sd": 0.126,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2017-11-28",
+     "ndvi": 0.311,
+     "sd": 0.106,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2017-12-18",
+     "ndvi": 0.544,
+     "sd": 0.072,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2017-12-28",
+     "ndvi": 0.742,
+     "sd": 0.122,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-01-22",
+     "ndvi": 0.836,
+     "sd": 0.186,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-02-11",
+     "ndvi": 0.851,
+     "sd": 0.171,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-03-28",
+     "ndvi": 0.423,
+     "sd": 0.058,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-05-22",
+     "ndvi": 0.32,
+     "sd": 0.105,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-06-16",
+     "ndvi": 0.235,
+     "sd": 0.104,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-06-21",
+     "ndvi": 0.268,
+     "sd": 0.075,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [
+     {
+      "fecha": "2018-02-06",
+      "ndvi": 0.84,
+      "prominencia": 0.574,
+      "etiqueta": "cultivo-primera",
+      "observaciones": 2
+     }
+    ],
+    "doble_cultivo": false
+   },
+   "relato": "Hubo un cultivo (cultivo de primera), con su mejor momento a principios de febrero.",
+   "comparativa": null,
+   "borde_no_recortado": false
+  },
+  {
+   "campana": "2018/19",
+   "puntos": [
+    {
+     "fecha": "2018-09-19",
+     "ndvi": 0.742,
+     "sd": 0.284,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-10-04",
+     "ndvi": 0.74,
+     "sd": 0.274,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-10-14",
+     "ndvi": 0.72,
+     "sd": 0.271,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-12-08",
+     "ndvi": 0.285,
+     "sd": 0.146,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2018-12-23",
+     "ndvi": 0.398,
+     "sd": 0.21,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-01-12",
+     "ndvi": 0.766,
+     "sd": 0.097,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-02-06",
+     "ndvi": 0.838,
+     "sd": 0.122,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-02-16",
+     "ndvi": 0.86,
+     "sd": 0.149,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-02-21",
+     "ndvi": 0.781,
+     "sd": 0.147,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-02-26",
+     "ndvi": 0.867,
+     "sd": 0.151,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-03-03",
+     "ndvi": 0.833,
+     "sd": 0.169,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-03-13",
+     "ndvi": 0.835,
+     "sd": 0.157,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-03-18",
+     "ndvi": 0.799,
+     "sd": 0.172,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-04-02",
+     "ndvi": 0.607,
+     "sd": 0.178,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-04-07",
+     "ndvi": 0.521,
+     "sd": 0.122,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-04-12",
+     "ndvi": 0.44,
+     "sd": 0.095,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-04-17",
+     "ndvi": 0.362,
+     "sd": 0.114,
+     "pixeles": 1015
+    },
+    {
+     "fecha": "2019-05-07",
+     "ndvi": 0.285,
+     "sd": 0.115,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-05-12",
+     "ndvi": 0.285,
+     "sd": 0.121,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-05-22",
+     "ndvi": 0.287,
+     "sd": 0.09,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-06-01",
+     "ndvi": 0.287,
+     "sd": 0.104,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [
+     {
+      "fecha": "2019-02-16",
+      "ndvi": 0.859,
+      "prominencia": 0.516,
+      "etiqueta": "cultivo-segunda",
+      "observaciones": 7
+     }
+    ],
+    "doble_cultivo": false
+   },
+   "relato": "Hubo un cultivo (probable soja de segunda o maíz tardío), con su mejor momento a mediados de febrero.",
+   "comparativa": "El mejor momento llegó 10 días más tarde que en 2017/18, a un nivel de verdor parecido.",
+   "borde_no_recortado": false
+  },
+  {
+   "campana": "2019/20",
+   "puntos": [
+    {
+     "fecha": "2019-07-01",
+     "ndvi": 0.419,
+     "sd": 0.092,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-07-06",
+     "ndvi": 0.39,
+     "sd": 0.088,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-07-16",
+     "ndvi": 0.37,
+     "sd": 0.083,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-07-31",
+     "ndvi": 0.338,
+     "sd": 0.053,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-08-05",
+     "ndvi": 0.313,
+     "sd": 0.072,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-08-10",
+     "ndvi": 0.298,
+     "sd": 0.089,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-08-15",
+     "ndvi": 0.297,
+     "sd": 0.107,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-09-04",
+     "ndvi": 0.319,
+     "sd": 0.157,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-09-14",
+     "ndvi": 0.305,
+     "sd": 0.186,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-09-24",
+     "ndvi": 0.319,
+     "sd": 0.208,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-09-29",
+     "ndvi": 0.312,
+     "sd": 0.223,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-10-14",
+     "ndvi": 0.335,
+     "sd": 0.224,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-10-19",
+     "ndvi": 0.251,
+     "sd": 0.068,
+     "pixeles": 974
+    },
+    {
+     "fecha": "2019-10-24",
+     "ndvi": 0.351,
+     "sd": 0.246,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-10-29",
+     "ndvi": 0.37,
+     "sd": 0.257,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-11-03",
+     "ndvi": 0.367,
+     "sd": 0.253,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-11-08",
+     "ndvi": 0.359,
+     "sd": 0.243,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-11-13",
+     "ndvi": 0.351,
+     "sd": 0.249,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-11-18",
+     "ndvi": 0.368,
+     "sd": 0.233,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-11-28",
+     "ndvi": 0.378,
+     "sd": 0.121,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-12-08",
+     "ndvi": 0.39,
+     "sd": 0.074,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-12-13",
+     "ndvi": 0.514,
+     "sd": 0.126,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-12-18",
+     "ndvi": 0.528,
+     "sd": 0.15,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2019-12-23",
+     "ndvi": 0.613,
+     "sd": 0.201,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-01-07",
+     "ndvi": 0.778,
+     "sd": 0.177,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-01-17",
+     "ndvi": 0.77,
+     "sd": 0.205,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-01-27",
+     "ndvi": 0.82,
+     "sd": 0.158,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-02-06",
+     "ndvi": 0.859,
+     "sd": 0.13,
+     "pixeles": 1185
+    },
+    {
+     "fecha": "2020-02-11",
+     "ndvi": 0.861,
+     "sd": 0.144,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-02-16",
+     "ndvi": 0.847,
+     "sd": 0.151,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-02-21",
+     "ndvi": 0.854,
+     "sd": 0.133,
+     "pixeles": 1006
+    },
+    {
+     "fecha": "2020-02-26",
+     "ndvi": 0.852,
+     "sd": 0.148,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-03-02",
+     "ndvi": 0.827,
+     "sd": 0.16,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-03-22",
+     "ndvi": 0.53,
+     "sd": 0.176,
+     "pixeles": 1112
+    },
+    {
+     "fecha": "2020-04-06",
+     "ndvi": 0.409,
+     "sd": 0.199,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-04-11",
+     "ndvi": 0.348,
+     "sd": 0.186,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-04-16",
+     "ndvi": 0.299,
+     "sd": 0.152,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-04-21",
+     "ndvi": 0.264,
+     "sd": 0.103,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-05-01",
+     "ndvi": 0.273,
+     "sd": 0.115,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-05-06",
+     "ndvi": 0.266,
+     "sd": 0.107,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-05-16",
+     "ndvi": 0.254,
+     "sd": 0.087,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-05-26",
+     "ndvi": 0.265,
+     "sd": 0.074,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-05-31",
+     "ndvi": 0.285,
+     "sd": 0.065,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-06-20",
+     "ndvi": 0.257,
+     "sd": 0.075,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-06-25",
+     "ndvi": 0.249,
+     "sd": 0.069,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [
+     {
+      "fecha": "2020-02-16",
+      "ndvi": 0.86,
+      "prominencia": 0.558,
+      "etiqueta": "cultivo-segunda",
+      "observaciones": 8
+     }
+    ],
+    "doble_cultivo": false
+   },
+   "relato": "Hubo un cultivo (probable soja de segunda o maíz tardío), con su mejor momento a mediados de febrero.",
+   "comparativa": "El mejor momento llegó en fechas parecidas a 2018/19, a un nivel de verdor parecido.",
+   "borde_no_recortado": false
+  },
+  {
+   "campana": "2020/21",
+   "puntos": [
+    {
+     "fecha": "2020-07-15",
+     "ndvi": 0.247,
+     "sd": 0.063,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-07-25",
+     "ndvi": 0.281,
+     "sd": 0.056,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-07-30",
+     "ndvi": 0.32,
+     "sd": 0.054,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-08-19",
+     "ndvi": 0.317,
+     "sd": 0.053,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-09-08",
+     "ndvi": 0.435,
+     "sd": 0.116,
+     "pixeles": 1193
+    },
+    {
+     "fecha": "2020-09-13",
+     "ndvi": 0.465,
+     "sd": 0.161,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-09-18",
+     "ndvi": 0.511,
+     "sd": 0.19,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-09-23",
+     "ndvi": 0.525,
+     "sd": 0.213,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-09-28",
+     "ndvi": 0.639,
+     "sd": 0.256,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-10-08",
+     "ndvi": 0.66,
+     "sd": 0.268,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-10-13",
+     "ndvi": 0.674,
+     "sd": 0.286,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-10-18",
+     "ndvi": 0.655,
+     "sd": 0.279,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-11-02",
+     "ndvi": 0.708,
+     "sd": 0.273,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-11-12",
+     "ndvi": 0.648,
+     "sd": 0.234,
+     "pixeles": 1194
+    },
+    {
+     "fecha": "2020-11-17",
+     "ndvi": 0.705,
+     "sd": 0.235,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-11-22",
+     "ndvi": 0.68,
+     "sd": 0.229,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-11-27",
+     "ndvi": 0.553,
+     "sd": 0.131,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-12-07",
+     "ndvi": 0.345,
+     "sd": 0.128,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-12-12",
+     "ndvi": 0.325,
+     "sd": 0.157,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-12-17",
+     "ndvi": 0.312,
+     "sd": 0.164,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-12-22",
+     "ndvi": 0.348,
+     "sd": 0.199,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2020-12-27",
+     "ndvi": 0.335,
+     "sd": 0.19,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-01-01",
+     "ndvi": 0.356,
+     "sd": 0.237,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-01-21",
+     "ndvi": 0.489,
+     "sd": 0.218,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-02-05",
+     "ndvi": 0.673,
+     "sd": 0.134,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-02-20",
+     "ndvi": 0.795,
+     "sd": 0.128,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-02-25",
+     "ndvi": 0.819,
+     "sd": 0.131,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-03-02",
+     "ndvi": 0.837,
+     "sd": 0.131,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-03-07",
+     "ndvi": 0.824,
+     "sd": 0.137,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-03-12",
+     "ndvi": 0.759,
+     "sd": 0.133,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-04-01",
+     "ndvi": 0.711,
+     "sd": 0.218,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-04-06",
+     "ndvi": 0.679,
+     "sd": 0.224,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-04-11",
+     "ndvi": 0.744,
+     "sd": 0.181,
+     "pixeles": 1023
+    },
+    {
+     "fecha": "2021-04-16",
+     "ndvi": 0.528,
+     "sd": 0.136,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-04-21",
+     "ndvi": 0.431,
+     "sd": 0.091,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-04-26",
+     "ndvi": 0.377,
+     "sd": 0.08,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-05-01",
+     "ndvi": 0.32,
+     "sd": 0.067,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-05-06",
+     "ndvi": 0.352,
+     "sd": 0.075,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-05-11",
+     "ndvi": 0.343,
+     "sd": 0.062,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-06-10",
+     "ndvi": 0.277,
+     "sd": 0.064,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-06-15",
+     "ndvi": 0.313,
+     "sd": 0.065,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-06-20",
+     "ndvi": 0.326,
+     "sd": 0.071,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-06-25",
+     "ndvi": 0.327,
+     "sd": 0.076,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [
+     {
+      "fecha": "2020-11-12",
+      "ndvi": 0.687,
+      "prominencia": 0.351,
+      "etiqueta": "cereal-invierno",
+      "observaciones": 9
+     },
+     {
+      "fecha": "2021-03-02",
+      "ndvi": 0.795,
+      "prominencia": 0.517,
+      "etiqueta": "cultivo-segunda",
+      "observaciones": 7
+     }
+    ],
+    "doble_cultivo": true
+   },
+   "relato": "Hubo dos cultivos: uno de invierno (probable trigo o cebada) con su mejor momento a mediados de noviembre, y uno de verano (probable soja de segunda o maíz tardío) que picó a principios de marzo.",
+   "comparativa": "El mejor momento llegó 14 días más tarde que en 2019/20, un 8% más abajo.",
+   "borde_no_recortado": false
+  },
+  {
+   "campana": "2021/22",
+   "puntos": [
+    {
+     "fecha": "2021-07-05",
+     "ndvi": 0.322,
+     "sd": 0.078,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-07-05",
+     "ndvi": 0.323,
+     "sd": 0.078,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-07-10",
+     "ndvi": 0.364,
+     "sd": 0.092,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-07-15",
+     "ndvi": 0.354,
+     "sd": 0.092,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-07-20",
+     "ndvi": 0.369,
+     "sd": 0.09,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-07-25",
+     "ndvi": 0.263,
+     "sd": 0.05,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-07-30",
+     "ndvi": 0.257,
+     "sd": 0.048,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-08-04",
+     "ndvi": 0.245,
+     "sd": 0.051,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-08-14",
+     "ndvi": 0.235,
+     "sd": 0.07,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-08-19",
+     "ndvi": 0.232,
+     "sd": 0.077,
+     "pixeles": 821
+    },
+    {
+     "fecha": "2021-08-24",
+     "ndvi": 0.249,
+     "sd": 0.098,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-08-29",
+     "ndvi": 0.216,
+     "sd": 0.086,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-09-18",
+     "ndvi": 0.246,
+     "sd": 0.129,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-10-03",
+     "ndvi": 0.285,
+     "sd": 0.153,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-10-18",
+     "ndvi": 0.281,
+     "sd": 0.15,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-10-28",
+     "ndvi": 0.304,
+     "sd": 0.103,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-11-12",
+     "ndvi": 0.551,
+     "sd": 0.071,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-11-17",
+     "ndvi": 0.653,
+     "sd": 0.081,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-11-22",
+     "ndvi": 0.684,
+     "sd": 0.109,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-11-27",
+     "ndvi": 0.76,
+     "sd": 0.126,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-12-02",
+     "ndvi": 0.762,
+     "sd": 0.144,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-12-07",
+     "ndvi": 0.804,
+     "sd": 0.157,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-12-17",
+     "ndvi": 0.818,
+     "sd": 0.166,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2021-12-22",
+     "ndvi": 0.792,
+     "sd": 0.173,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-01-06",
+     "ndvi": 0.73,
+     "sd": 0.152,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-01-11",
+     "ndvi": 0.618,
+     "sd": 0.178,
+     "pixeles": 777
+    },
+    {
+     "fecha": "2022-01-21",
+     "ndvi": 0.608,
+     "sd": 0.142,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-01-31",
+     "ndvi": 0.608,
+     "sd": 0.105,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-02-10",
+     "ndvi": 0.581,
+     "sd": 0.097,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-02-15",
+     "ndvi": 0.544,
+     "sd": 0.095,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-02-25",
+     "ndvi": 0.492,
+     "sd": 0.113,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-03-02",
+     "ndvi": 0.406,
+     "sd": 0.136,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-03-07",
+     "ndvi": 0.355,
+     "sd": 0.172,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-03-12",
+     "ndvi": 0.373,
+     "sd": 0.169,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-03-27",
+     "ndvi": 0.301,
+     "sd": 0.174,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-04-01",
+     "ndvi": 0.3,
+     "sd": 0.154,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-04-06",
+     "ndvi": 0.279,
+     "sd": 0.122,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-04-11",
+     "ndvi": 0.294,
+     "sd": 0.136,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-04-16",
+     "ndvi": 0.3,
+     "sd": 0.114,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-04-21",
+     "ndvi": 0.338,
+     "sd": 0.113,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-05-01",
+     "ndvi": 0.331,
+     "sd": 0.092,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-05-06",
+     "ndvi": 0.309,
+     "sd": 0.077,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-05-21",
+     "ndvi": 0.308,
+     "sd": 0.06,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-05-31",
+     "ndvi": 0.279,
+     "sd": 0.067,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-06-10",
+     "ndvi": 0.271,
+     "sd": 0.065,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-06-15",
+     "ndvi": 0.242,
+     "sd": 0.058,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-06-25",
+     "ndvi": 0.177,
+     "sd": 0.023,
+     "pixeles": 1020
+    },
+    {
+     "fecha": "2022-06-30",
+     "ndvi": 0.257,
+     "sd": 0.048,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [
+     {
+      "fecha": "2021-12-22",
+      "ndvi": 0.795,
+      "prominencia": 0.56,
+      "etiqueta": "cultivo-primera",
+      "observaciones": 9
+     }
+    ],
+    "doble_cultivo": false
+   },
+   "relato": "Hubo un cultivo (cultivo de primera), con su mejor momento a fines de diciembre.",
+   "comparativa": "El mejor momento llegó 70 días más temprano que en 2020/21, a un nivel de verdor parecido.",
+   "borde_no_recortado": false
+  },
+  {
+   "campana": "2022/23",
+   "puntos": [
+    {
+     "fecha": "2022-07-10",
+     "ndvi": 0.221,
+     "sd": 0.024,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-07-20",
+     "ndvi": 0.271,
+     "sd": 0.024,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-07-30",
+     "ndvi": 0.339,
+     "sd": 0.04,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-08-09",
+     "ndvi": 0.407,
+     "sd": 0.07,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-08-14",
+     "ndvi": 0.435,
+     "sd": 0.088,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-08-19",
+     "ndvi": 0.465,
+     "sd": 0.084,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-08-24",
+     "ndvi": 0.442,
+     "sd": 0.091,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-08-29",
+     "ndvi": 0.538,
+     "sd": 0.119,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-09-03",
+     "ndvi": 0.511,
+     "sd": 0.113,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-09-13",
+     "ndvi": 0.513,
+     "sd": 0.12,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-09-23",
+     "ndvi": 0.588,
+     "sd": 0.144,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-09-28",
+     "ndvi": 0.577,
+     "sd": 0.146,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-10-03",
+     "ndvi": 0.543,
+     "sd": 0.141,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-10-13",
+     "ndvi": 0.581,
+     "sd": 0.145,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-10-23",
+     "ndvi": 0.366,
+     "sd": 0.062,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-10-28",
+     "ndvi": 0.352,
+     "sd": 0.054,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-11-02",
+     "ndvi": 0.524,
+     "sd": 0.109,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-11-22",
+     "ndvi": 0.404,
+     "sd": 0.089,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-11-27",
+     "ndvi": 0.331,
+     "sd": 0.087,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-12-02",
+     "ndvi": 0.319,
+     "sd": 0.115,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-12-17",
+     "ndvi": 0.27,
+     "sd": 0.114,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-12-22",
+     "ndvi": 0.258,
+     "sd": 0.091,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2022-12-27",
+     "ndvi": 0.305,
+     "sd": 0.114,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-01-06",
+     "ndvi": 0.337,
+     "sd": 0.087,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-01-31",
+     "ndvi": 0.762,
+     "sd": 0.11,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-02-05",
+     "ndvi": 0.769,
+     "sd": 0.115,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-02-10",
+     "ndvi": 0.666,
+     "sd": 0.103,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-02-15",
+     "ndvi": 0.631,
+     "sd": 0.088,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-02-20",
+     "ndvi": 0.555,
+     "sd": 0.085,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-02-25",
+     "ndvi": 0.442,
+     "sd": 0.087,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-03-02",
+     "ndvi": 0.378,
+     "sd": 0.089,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-03-07",
+     "ndvi": 0.34,
+     "sd": 0.085,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-03-12",
+     "ndvi": 0.311,
+     "sd": 0.082,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-03-17",
+     "ndvi": 0.313,
+     "sd": 0.096,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-03-27",
+     "ndvi": 0.317,
+     "sd": 0.111,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-04-01",
+     "ndvi": 0.325,
+     "sd": 0.114,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-04-26",
+     "ndvi": 0.291,
+     "sd": 0.106,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-05-01",
+     "ndvi": 0.325,
+     "sd": 0.11,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-05-11",
+     "ndvi": 0.28,
+     "sd": 0.088,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-05-16",
+     "ndvi": 0.27,
+     "sd": 0.072,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-05-31",
+     "ndvi": 0.253,
+     "sd": 0.07,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-06-05",
+     "ndvi": 0.278,
+     "sd": 0.062,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-06-15",
+     "ndvi": 0.284,
+     "sd": 0.051,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-06-20",
+     "ndvi": 0.247,
+     "sd": 0.051,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-06-25",
+     "ndvi": 0.212,
+     "sd": 0.049,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [
+     {
+      "fecha": "2022-09-28",
+      "ndvi": 0.568,
+      "prominencia": 0.27,
+      "etiqueta": "cereal-invierno",
+      "observaciones": 9
+     },
+     {
+      "fecha": "2023-02-05",
+      "ndvi": 0.696,
+      "prominencia": 0.476,
+      "etiqueta": "cultivo-primera",
+      "observaciones": 9
+     }
+    ],
+    "doble_cultivo": false
+   },
+   "relato": "Hubo un cultivo (cultivo de primera), con su mejor momento a principios de febrero. También se marcó otro pico menor a fines de septiembre.",
+   "comparativa": "El mejor momento llegó 45 días más tarde que en 2021/22, un 12% más abajo.",
+   "borde_no_recortado": false
+  },
+  {
+   "campana": "2023/24",
+   "puntos": [
+    {
+     "fecha": "2023-07-15",
+     "ndvi": 0.215,
+     "sd": 0.041,
+     "pixeles": 1189
+    },
+    {
+     "fecha": "2023-07-20",
+     "ndvi": 0.278,
+     "sd": 0.046,
+     "pixeles": 1040
+    },
+    {
+     "fecha": "2023-08-04",
+     "ndvi": 0.393,
+     "sd": 0.085,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-08-09",
+     "ndvi": 0.434,
+     "sd": 0.12,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-08-14",
+     "ndvi": 0.449,
+     "sd": 0.134,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-08-29",
+     "ndvi": 0.523,
+     "sd": 0.185,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-09-13",
+     "ndvi": 0.647,
+     "sd": 0.244,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-09-18",
+     "ndvi": 0.66,
+     "sd": 0.271,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-09-28",
+     "ndvi": 0.692,
+     "sd": 0.282,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-10-08",
+     "ndvi": 0.676,
+     "sd": 0.277,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-10-13",
+     "ndvi": 0.698,
+     "sd": 0.276,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-10-28",
+     "ndvi": 0.7,
+     "sd": 0.263,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-11-12",
+     "ndvi": 0.669,
+     "sd": 0.221,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-11-17",
+     "ndvi": 0.562,
+     "sd": 0.187,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-11-22",
+     "ndvi": 0.55,
+     "sd": 0.155,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-11-27",
+     "ndvi": 0.334,
+     "sd": 0.096,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-12-02",
+     "ndvi": 0.332,
+     "sd": 0.131,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-12-12",
+     "ndvi": 0.288,
+     "sd": 0.132,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-12-22",
+     "ndvi": 0.371,
+     "sd": 0.256,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2023-12-27",
+     "ndvi": 0.388,
+     "sd": 0.162,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-01-11",
+     "ndvi": 0.603,
+     "sd": 0.154,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-01-26",
+     "ndvi": 0.797,
+     "sd": 0.129,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-02-05",
+     "ndvi": 0.684,
+     "sd": 0.163,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-02-20",
+     "ndvi": 0.799,
+     "sd": 0.157,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-03-01",
+     "ndvi": 0.844,
+     "sd": 0.143,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-03-06",
+     "ndvi": 0.827,
+     "sd": 0.135,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-03-21",
+     "ndvi": 0.822,
+     "sd": 0.124,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-03-26",
+     "ndvi": 0.765,
+     "sd": 0.167,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-04-05",
+     "ndvi": 0.706,
+     "sd": 0.137,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-05-10",
+     "ndvi": 0.329,
+     "sd": 0.089,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-05-20",
+     "ndvi": 0.2,
+     "sd": 0.026,
+     "pixeles": 1166
+    },
+    {
+     "fecha": "2024-06-19",
+     "ndvi": 0.274,
+     "sd": 0.053,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-06-24",
+     "ndvi": 0.275,
+     "sd": 0.06,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-06-29",
+     "ndvi": 0.273,
+     "sd": 0.057,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [
+     {
+      "fecha": "2023-10-23",
+      "ndvi": 0.699,
+      "prominencia": 0.383,
+      "etiqueta": "cereal-invierno",
+      "observaciones": 7
+     },
+     {
+      "fecha": "2024-03-11",
+      "ndvi": 0.834,
+      "prominencia": 0.614,
+      "etiqueta": "cultivo-segunda",
+      "observaciones": 6
+     }
+    ],
+    "doble_cultivo": true
+   },
+   "relato": "Hubo dos cultivos: uno de invierno (probable trigo o cebada) con su mejor momento a fines de octubre, y uno de verano (probable soja de segunda o maíz tardío) que picó a mediados de marzo.",
+   "comparativa": "El mejor momento llegó 35 días más tarde que en 2022/23, un 20% más arriba.",
+   "borde_no_recortado": false
+  },
+  {
+   "campana": "2024/25",
+   "puntos": [
+    {
+     "fecha": "2024-07-04",
+     "ndvi": 0.256,
+     "sd": 0.051,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-07-09",
+     "ndvi": 0.249,
+     "sd": 0.045,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-07-14",
+     "ndvi": 0.229,
+     "sd": 0.034,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-07-29",
+     "ndvi": 0.248,
+     "sd": 0.038,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-08-13",
+     "ndvi": 0.225,
+     "sd": 0.054,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-08-28",
+     "ndvi": 0.19,
+     "sd": 0.049,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-09-02",
+     "ndvi": 0.228,
+     "sd": 0.088,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-09-07",
+     "ndvi": 0.241,
+     "sd": 0.094,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-09-12",
+     "ndvi": 0.251,
+     "sd": 0.102,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-09-27",
+     "ndvi": 0.254,
+     "sd": 0.098,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-10-02",
+     "ndvi": 0.265,
+     "sd": 0.115,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-10-12",
+     "ndvi": 0.257,
+     "sd": 0.125,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-10-27",
+     "ndvi": 0.276,
+     "sd": 0.15,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-11-06",
+     "ndvi": 0.293,
+     "sd": 0.16,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-11-11",
+     "ndvi": 0.296,
+     "sd": 0.169,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-11-16",
+     "ndvi": 0.243,
+     "sd": 0.104,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-11-21",
+     "ndvi": 0.254,
+     "sd": 0.114,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-11-26",
+     "ndvi": 0.269,
+     "sd": 0.15,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-12-06",
+     "ndvi": 0.296,
+     "sd": 0.119,
+     "pixeles": 1019
+    },
+    {
+     "fecha": "2024-12-11",
+     "ndvi": 0.296,
+     "sd": 0.111,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-12-16",
+     "ndvi": 0.318,
+     "sd": 0.117,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2024-12-26",
+     "ndvi": 0.404,
+     "sd": 0.07,
+     "pixeles": 956
+    },
+    {
+     "fecha": "2025-01-05",
+     "ndvi": 0.588,
+     "sd": 0.127,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-01-15",
+     "ndvi": 0.657,
+     "sd": 0.177,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-01-20",
+     "ndvi": 0.77,
+     "sd": 0.173,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-01-25",
+     "ndvi": 0.772,
+     "sd": 0.171,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-01-30",
+     "ndvi": 0.77,
+     "sd": 0.161,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-02-09",
+     "ndvi": 0.845,
+     "sd": 0.129,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-02-19",
+     "ndvi": 0.825,
+     "sd": 0.13,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-03-18",
+     "ndvi": 0.811,
+     "sd": 0.102,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-03-26",
+     "ndvi": 0.776,
+     "sd": 0.099,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-04-05",
+     "ndvi": 0.711,
+     "sd": 0.15,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-04-27",
+     "ndvi": 0.416,
+     "sd": 0.105,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-04-30",
+     "ndvi": 0.383,
+     "sd": 0.097,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-05-10",
+     "ndvi": 0.323,
+     "sd": 0.119,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-05-30",
+     "ndvi": 0.312,
+     "sd": 0.102,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-06-06",
+     "ndvi": 0.296,
+     "sd": 0.079,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-06-19",
+     "ndvi": 0.263,
+     "sd": 0.075,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-06-24",
+     "ndvi": 0.261,
+     "sd": 0.058,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-06-26",
+     "ndvi": 0.273,
+     "sd": 0.056,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-06-29",
+     "ndvi": 0.267,
+     "sd": 0.053,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [
+     {
+      "fecha": "2025-02-19",
+      "ndvi": 0.829,
+      "prominencia": 0.569,
+      "etiqueta": "cultivo-segunda",
+      "observaciones": 6
+     }
+    ],
+    "doble_cultivo": false
+   },
+   "relato": "Hubo un cultivo (probable soja de segunda o maíz tardío), con su mejor momento a mediados de febrero.",
+   "comparativa": "El mejor momento llegó 21 días más temprano que en 2023/24, a un nivel de verdor parecido.",
+   "borde_no_recortado": false
+  },
+  {
+   "campana": "2025/26",
+   "puntos": [
+    {
+     "fecha": "2025-07-04",
+     "ndvi": 0.181,
+     "sd": 0.019,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-07-14",
+     "ndvi": 0.231,
+     "sd": 0.064,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-07-19",
+     "ndvi": 0.261,
+     "sd": 0.059,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-07-24",
+     "ndvi": 0.259,
+     "sd": 0.044,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-08-03",
+     "ndvi": 0.38,
+     "sd": 0.07,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-08-05",
+     "ndvi": 0.376,
+     "sd": 0.079,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-08-08",
+     "ndvi": 0.405,
+     "sd": 0.087,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-08-23",
+     "ndvi": 0.533,
+     "sd": 0.166,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-08-25",
+     "ndvi": 0.523,
+     "sd": 0.177,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-08-28",
+     "ndvi": 0.58,
+     "sd": 0.22,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-09-07",
+     "ndvi": 0.662,
+     "sd": 0.275,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-09-12",
+     "ndvi": 0.67,
+     "sd": 0.281,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-09-17",
+     "ndvi": 0.375,
+     "sd": 0.099,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-09-22",
+     "ndvi": 0.725,
+     "sd": 0.293,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-10-02",
+     "ndvi": 0.723,
+     "sd": 0.282,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-10-07",
+     "ndvi": 0.749,
+     "sd": 0.266,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-11-01",
+     "ndvi": 0.702,
+     "sd": 0.26,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-11-13",
+     "ndvi": 0.727,
+     "sd": 0.244,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-11-26",
+     "ndvi": 0.468,
+     "sd": 0.117,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-12-03",
+     "ndvi": 0.351,
+     "sd": 0.162,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-12-16",
+     "ndvi": 0.349,
+     "sd": 0.235,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-12-23",
+     "ndvi": 0.355,
+     "sd": 0.269,
+     "pixeles": 1147
+    },
+    {
+     "fecha": "2025-12-26",
+     "ndvi": 0.375,
+     "sd": 0.259,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2025-12-31",
+     "ndvi": 0.39,
+     "sd": 0.254,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-01-05",
+     "ndvi": 0.43,
+     "sd": 0.262,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-01-12",
+     "ndvi": 0.492,
+     "sd": 0.225,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-01-20",
+     "ndvi": 0.619,
+     "sd": 0.161,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-01-25",
+     "ndvi": 0.707,
+     "sd": 0.148,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-01-30",
+     "ndvi": 0.795,
+     "sd": 0.144,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-02-14",
+     "ndvi": 0.846,
+     "sd": 0.156,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-02-24",
+     "ndvi": 0.874,
+     "sd": 0.15,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-03-01",
+     "ndvi": 0.858,
+     "sd": 0.158,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-03-11",
+     "ndvi": 0.853,
+     "sd": 0.147,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-03-16",
+     "ndvi": 0.798,
+     "sd": 0.192,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-03-26",
+     "ndvi": 0.765,
+     "sd": 0.233,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-04-10",
+     "ndvi": 0.656,
+     "sd": 0.184,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-04-12",
+     "ndvi": 0.587,
+     "sd": 0.16,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-04-25",
+     "ndvi": 0.362,
+     "sd": 0.106,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-04-30",
+     "ndvi": 0.36,
+     "sd": 0.098,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-05-02",
+     "ndvi": 0.352,
+     "sd": 0.091,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-05-10",
+     "ndvi": 0.321,
+     "sd": 0.071,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-05-15",
+     "ndvi": 0.248,
+     "sd": 0.069,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-05-20",
+     "ndvi": 0.243,
+     "sd": 0.067,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-05-22",
+     "ndvi": 0.245,
+     "sd": 0.06,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-05-30",
+     "ndvi": 0.236,
+     "sd": 0.053,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-06-11",
+     "ndvi": 0.275,
+     "sd": 0.065,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-06-14",
+     "ndvi": 0.347,
+     "sd": 0.061,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-06-19",
+     "ndvi": 0.318,
+     "sd": 0.063,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-06-29",
+     "ndvi": 0.291,
+     "sd": 0.065,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [
+     {
+      "fecha": "2025-10-02",
+      "ndvi": 0.729,
+      "prominencia": 0.386,
+      "etiqueta": "cereal-invierno",
+      "observaciones": 7
+     },
+     {
+      "fecha": "2026-03-01",
+      "ndvi": 0.865,
+      "prominencia": 0.624,
+      "etiqueta": "cultivo-segunda",
+      "observaciones": 7
+     }
+    ],
+    "doble_cultivo": true
+   },
+   "relato": "Hubo dos cultivos: uno de invierno (probable trigo o cebada) con su mejor momento a principios de octubre, y uno de verano (probable soja de segunda o maíz tardío) que picó a principios de marzo.",
+   "comparativa": "El mejor momento llegó 10 días más tarde que en 2024/25, a un nivel de verdor parecido.",
+   "borde_no_recortado": false
+  },
+  {
+   "campana": "2026/27",
+   "puntos": [
+    {
+     "fecha": "2026-07-09",
+     "ndvi": 0.246,
+     "sd": 0.053,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-07-19",
+     "ndvi": 0.2,
+     "sd": 0.041,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-07-29",
+     "ndvi": 0.232,
+     "sd": 0.072,
+     "pixeles": 1195
+    },
+    {
+     "fecha": "2026-08-08",
+     "ndvi": 0.258,
+     "sd": 0.098,
+     "pixeles": 1195
+    }
+   ],
+   "fenologia": {
+    "picos": [],
+    "doble_cultivo": false
+   },
+   "relato": "No se detectó un ciclo de cultivo claro en esta campaña.",
+   "comparativa": null,
+   "borde_no_recortado": false
+  }
+ ]
+}

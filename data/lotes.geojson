@@ -1,0 +1,365 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -64.184103,
+       -33.075648
+      ],
+      [
+       -64.179382,
+       -33.075648
+      ],
+      [
+       -64.179382,
+       -33.086436
+      ],
+      [
+       -64.184103,
+       -33.086436
+      ],
+      [
+       -64.184103,
+       -33.075648
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "rio-cuarto-01",
+    "nombre": "Río Cuarto Este",
+    "localidad": "Río Cuarto",
+    "provincia": "Córdoba",
+    "region": "sur-cordoba",
+    "superficie_ha": 52.8,
+    "cultivo_tipico": "maíz tardío",
+    "notas_demo": "Maíz tardío, campaña normal. El lote de apertura de la demo."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -64.248948,
+       -33.193449
+      ],
+      [
+       -64.244442,
+       -33.193449
+      ],
+      [
+       -64.244442,
+       -33.199554
+      ],
+      [
+       -64.248948,
+       -33.199554
+      ],
+      [
+       -64.248948,
+       -33.193449
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "rio-cuarto-02",
+    "nombre": "Río Cuarto Sur",
+    "localidad": "Río Cuarto",
+    "provincia": "Córdoba",
+    "region": "sur-cordoba",
+    "superficie_ha": 28.5,
+    "cultivo_tipico": "soja de primera",
+    "notas_demo": "Soja de primera, ciclo limpio de un solo pico."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -64.352331,
+       -32.992755
+      ],
+      [
+       -64.344606,
+       -32.992755
+      ],
+      [
+       -64.344606,
+       -32.999234
+      ],
+      [
+       -64.352331,
+       -32.999234
+      ],
+      [
+       -64.352331,
+       -32.992755
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "rio-cuarto-03",
+    "nombre": "Río Cuarto Norte",
+    "localidad": "Río Cuarto",
+    "provincia": "Córdoba",
+    "region": "sur-cordoba",
+    "superficie_ha": 51.9,
+    "cultivo_tipico": "soja",
+    "notas_demo": "Golpeado por la sequía 22/23 — el lote de la comparación de campañas."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -64.247446,
+       -33.043493
+      ],
+      [
+       -64.242725,
+       -33.043493
+      ],
+      [
+       -64.242725,
+       -33.04781
+      ],
+      [
+       -64.247446,
+       -33.04781
+      ],
+      [
+       -64.247446,
+       -33.043493
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "las-higueras-01",
+    "nombre": "Las Higueras",
+    "localidad": "Las Higueras",
+    "provincia": "Córdoba",
+    "region": "sur-cordoba",
+    "superficie_ha": 21.1,
+    "cultivo_tipico": "maní",
+    "notas_demo": "Maní: el que marca la diferencia frente a un productor de la zona."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -63.802586,
+       -32.855112
+      ],
+      [
+       -63.79014,
+       -32.855112
+      ],
+      [
+       -63.79014,
+       -32.857816
+      ],
+      [
+       -63.802586,
+       -32.857816
+      ],
+      [
+       -63.802586,
+       -32.855112
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "gral-cabrera-01",
+    "nombre": "General Cabrera",
+    "localidad": "General Cabrera",
+    "provincia": "Córdoba",
+    "region": "sur-cordoba",
+    "superficie_ha": 35.0,
+    "cultivo_tipico": "maní",
+    "notas_demo": "Maní en la zona por excelencia del cultivo."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -64.684711,
+       -33.351609
+      ],
+      [
+       -64.677973,
+       -33.351
+      ],
+      [
+       -64.677544,
+       -33.35376
+      ],
+      [
+       -64.684153,
+       -33.354692
+      ],
+      [
+       -64.684711,
+       -33.351609
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "sampacho-01",
+    "nombre": "Sampacho",
+    "localidad": "Sampacho",
+    "provincia": "Córdoba",
+    "region": "sur-cordoba",
+    "superficie_ha": 20.5,
+    "cultivo_tipico": "soja / maíz",
+    "notas_demo": "Ambientes marcados: desvío alto dentro del lote, para hablar de heterogeneidad."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -60.505829,
+       -33.831924
+      ],
+      [
+       -60.499821,
+       -33.831924
+      ],
+      [
+       -60.499821,
+       -33.835845
+      ],
+      [
+       -60.505829,
+       -33.835845
+      ],
+      [
+       -60.505829,
+       -33.831924
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "pergamino-01",
+    "nombre": "Pergamino",
+    "localidad": "Pergamino",
+    "provincia": "Buenos Aires",
+    "region": "zona-nucleo",
+    "superficie_ha": 24.2,
+    "cultivo_tipico": "trigo / soja de segunda",
+    "notas_demo": "Doble cultivo trigo / soja de segunda: el caso didáctico del proyecto."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -60.90713,
+       -34.516635
+      ],
+      [
+       -60.903912,
+       -34.515822
+      ],
+      [
+       -60.902281,
+       -34.51957
+      ],
+      [
+       -60.905542,
+       -34.520525
+      ],
+      [
+       -60.90713,
+       -34.516635
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "junin-01",
+    "nombre": "Junín",
+    "localidad": "Junín",
+    "provincia": "Buenos Aires",
+    "region": "zona-nucleo",
+    "superficie_ha": 14.1,
+    "cultivo_tipico": "trigo / soja de segunda",
+    "notas_demo": "Doble cultivo, segundo ejemplo para mostrar que no fue casualidad."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -61.844444,
+       -33.654066
+      ],
+      [
+       -61.838865,
+       -33.654066
+      ],
+      [
+       -61.838865,
+       -33.657996
+      ],
+      [
+       -61.844444,
+       -33.657996
+      ],
+      [
+       -61.844444,
+       -33.654066
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "venado-tuerto-01",
+    "nombre": "Venado Tuerto",
+    "localidad": "Venado Tuerto",
+    "provincia": "Santa Fe",
+    "region": "zona-nucleo",
+    "superficie_ha": 22.6,
+    "cultivo_tipico": "soja de primera",
+    "notas_demo": "Soja de primera en zona núcleo, para contrastar con la misma soja en Córdoba."
+   }
+  }
+ ]
+}
