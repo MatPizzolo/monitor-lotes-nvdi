@@ -29,3 +29,5 @@ frontend/public/data/
 # data/series/ y data/lotes.geojson SÍ se versionan, a propósito: son lo que
 # hace que la demo funcione sin red ni credenciales. Ver docs/SPEC.md §5.
 # No agregar reglas que los ignoren.
+.vercel
+.env*
